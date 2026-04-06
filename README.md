@@ -22,3 +22,4 @@ You can contribute to this repo by forking the repo, clonning it, make your chan
 - [ ] Being easily customisable and maybe later with Omega's website
 - [ ] Have a well thought-out separation for commands
 - [ ] Differentiate perfectly and cleanly the 2 servers
+a
